@@ -1,0 +1,8 @@
+def Multiply(w,h):
+    Multiply=int(w)*int(h)
+    return Multiply
+
+
+inp1=input("w :")
+inp2=input("h :")
+print("Multiply=",Multiply(inp1,inp2))
